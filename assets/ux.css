@@ -12,13 +12,13 @@ body.shift-home{--surface:#fff;--hair:#e2e8f0;--ink-900:#0f172a;--ink-700:#33415
 @media (prefers-reduced-motion:reduce){.shift-home *{transition:none!important;animation:none!important}}
 
 /* Sticky header */
-.shift-home header{position:sticky;top:0;z-index:20;margin:0 calc(-1*clamp(20px,5vw,80px));padding:18px clamp(20px,5vw,80px);background:rgba(248,250,252,.82);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent}
-.shift-home header.scrolled{border-bottom-color:var(--hair)}
+.shift-home header{position:sticky;top:0;z-index:20;margin:0 calc(-1*clamp(20px,5vw,80px));padding:18px clamp(20px,5vw,80px);background:rgba(11,18,38,.98);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent}
+.shift-home header.scrolled{border-bottom-color:rgba(255,255,255,.08)}
 .shift-home .primary{align-items:center}
 .shift-home .primary a{color:var(--ink-700);padding:6px 2px;border-bottom:2px solid transparent}
 .shift-home .primary a:hover,.shift-home .primary a.current{color:var(--ink-900);border-bottom-color:var(--indigo)}
-.shift-home .primary a.header-cta{border:0;background:var(--ink-900);color:#fff;padding:9px 16px;border-radius:8px;font-weight:600}
-.shift-home .primary a.header-cta:hover{background:var(--indigo);color:#fff}
+.shift-home .primary a.header-cta{border:0;background:#2F6BFF;color:#fff;padding:9px 16px;border-radius:8px;font-weight:600}
+.shift-home .primary a.header-cta:hover{background:#5B93FF;color:#fff}
 
 /* Buttons */
 .shift-home .cta{background:var(--ink-900);color:#fff;border-radius:10px;padding:15px 22px;box-shadow:0 1px 2px rgba(15,23,42,.2)}
@@ -156,3 +156,5 @@ html:not(.js) .stepper-panels{display:grid;gap:16px}
 .hero-copy .qualification .copy-email{display:inline-block;margin:8px 0 0}
 .stepper-bar button:focus-visible,.explorer-list button:focus-visible{outline-offset:-2px}
 @media (max-width:900px){.explorer-note{display:none}.trust-strip span{font-size:12px;padding:7px 12px}}
+
+.shift-home header .primary a:not(.header-cta){color:#C9D3E3}.shift-home header .primary a:not(.header-cta):hover{color:#fff}
