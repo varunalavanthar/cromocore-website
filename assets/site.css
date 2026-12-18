@@ -62,12 +62,9 @@ canvas { position: fixed; inset: 0; z-index: 1; display: block; }
   padding: 30px 36px;
 }
 header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-.mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
-.mark svg { width: 30px; height: 30px; }
+.mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+.mark svg { width: 32px; height: 32px; }
 .mark span { font-family: var(--font-display); font-weight: 500; font-size: 14px; letter-spacing: 0.32em; }
-.mark .ring { stroke: var(--ink-soft); }
-.mark .orbit { stroke: var(--accent); }
-.mark .moon { fill: var(--accent); }
 .status {
   font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted);
   display: inline-flex; align-items: center; gap: 10px;
