@@ -64,7 +64,7 @@ canvas { position: fixed; inset: 0; z-index: 1; display: block; }
 header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
 .mark svg { width: 32px; height: 32px; }
-.mark span { font-family: var(--font-display); font-weight: 500; font-size: 16px; letter-spacing: 0.04em; }
+.mark span { font-family: var(--font-display); font-weight: 500; font-size: 16px; letter-spacing: 0.04em; white-space: nowrap; }
 .mark b { font-weight: 700; }
 .mark i { font-style: normal; font-weight: 200; color: #5B93FF; }
 .status {
