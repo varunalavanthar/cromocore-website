@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CROMO Shift brochure</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://cromocore.com/brochure/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBFCFE,#0D1526);--alt:light-dark(#EEF4FE,#131E35);--ink:light-dark(#0E1A33,#EEF2FA);--body:light-dark(#46536B,#B7C3D9);--line:light-dark(#DCE5F3,#243354);--card:light-dark(#FFFFFF,#18253F);--blue:#2F7BF6;--deep:#1A56C4;--lime:#C6F36B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Arial,sans-serif;color:var(--ink);margin:0;line-height:1.08;letter-spacing:-.02em}
+p{margin:0}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+img{display:block;width:100%;height:auto}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#2F7BF6 0%,#1A56C4 70%);color:#E8F0FE;padding:28px 0 0;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px 'Plus Jakarta Sans',Arial,sans-serif;color:#fff}
+.logo svg{width:34px;height:34px}
+.pill{font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.16);color:#fff}
+.hero h1{color:#fff;font-size:clamp(38px,6vw,68px);max-width:880px;margin-top:64px}
+.hero .lead{font-size:clamp(18px,2vw,21px);max-width:680px;margin-top:20px;color:#E8F0FE}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{font-size:15px;font-weight:600;padding:8px 16px;border-radius:99px;background:#fff;color:#1A56C4}
+.frame{margin-top:56px;border-radius:18px 18px 0 0;background:#fff;padding:10px 10px 0;box-shadow:0 -10px 60px rgba(8,20,60,.35)}
+.frame .bar{display:flex;gap:6px;padding:4px 6px 10px}.frame .bar i{width:10px;height:10px;border-radius:50%;background:#DCE5F3}
+.frame img{border-radius:8px 8px 0 0}
+
+/* value band */
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding:80px 0}
+.val svg{width:48px;height:48px;padding:11px;border-radius:14px;background:var(--alt);color:var(--blue)}
+.val h3{font-size:26px;margin:18px 0 8px}
+@media(max-width:760px){.vals{grid-template-columns:minmax(0,1fr);gap:32px;padding:56px 0}}
+
+/* features */
+.feat{padding:88px 0;background:var(--alt)}
+.feat:nth-of-type(even){background:var(--bg)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.row.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.row.flip .txt{order:2}
+.kick{font-weight:600;color:var(--blue);margin-bottom:12px}
+.txt h2{font-size:clamp(30px,3.6vw,44px)}
+.txt>p{margin-top:16px;font-size:18px}
+.ticks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(14,26,51,.16);background:#fff}
+@media(max-width:860px){.row,.row.flip{grid-template-columns:minmax(0,1fr);gap:32px}.row.flip .txt{order:0}.feat{padding:56px 0}}
+
+/* journey */
+.jour{padding:88px 0;background:#0E1A33;color:#B7C3D9}
+.jour h2{color:#fff;font-size:clamp(30px,3.6vw,44px);max-width:760px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:44px;counter-reset:s}
+.st{background:#18253F;border-radius:14px;padding:22px 18px;border-top:4px solid var(--blue)}
+.st b{display:block;font:800 30px 'Plus Jakarta Sans',Arial,sans-serif;color:#7FB0FF}
+.st h3{color:#fff;font-size:20px;margin:8px 0 6px}
+.st p{font-size:15px;line-height:1.5}
+@media(max-width:960px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* partners */
+.part{padding:88px 0}
+.part h2{font-size:clamp(30px,3.6vw,44px);max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
+.card svg{width:28px;height:28px;color:var(--blue)}
+.card h3{font-size:21px;margin:14px 0 8px}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
+
+/* roadmap */
+.road{padding:0 0 88px}
+.box{border:2px dashed var(--line);border-radius:20px;padding:36px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px}
+.box h3{font-size:26px}
+.box .tag{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px;background:var(--alt);color:var(--body)}
+.box ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
+.box li{padding-left:18px;position:relative}.box li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;border:2px solid var(--blue)}
+@media(max-width:760px){.box{grid-template-columns:minmax(0,1fr);padding:24px}.box ul{grid-template-columns:minmax(0,1fr)}}
+
+/* cta */
+.cta{background:linear-gradient(160deg,#2F7BF6,#1A56C4);color:#E8F0FE;padding:80px 0 40px}
+.cta h2{color:#fff;font-size:clamp(32px,4.4vw,54px);max-width:860px}
+.cta .lead{font-size:20px;margin-top:16px;max-width:640px}
+.btn{display:inline-block;margin-top:28px;background:#fff;color:#1A56C4;font-weight:600;padding:14px 26px;border-radius:12px;text-decoration:none}
+.fine{margin-top:64px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:13px;color:#CFDDF8;display:grid;gap:6px}
+@media print{.hero,.cta,.jour{-webkit-print-color-adjust:exact;print-color-adjust:exact}.feat,.jour,.part{break-inside:avoid}}
+.w.w{padding-left:24px;padding-right:24px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="w">
+    <div class="top">
+      <div class="logo"><svg viewBox="302 238 420 420" aria-hidden="true"><path d="M688.4 561.0 A197 197 0 1 1 688.4 335.0 C650.0 345.0 619.3 388.4 594.6 356.9 A148 148 0 1 0 594.6 539.1 C619.3 507.6 650.0 551.0 688.4 561.0 Z" fill="none" stroke="#fff" stroke-width="26" stroke-miterlimit="8"/><path d="M526 348.98 A100 100 0 1 0 526 547.02 A100 100 0 0 1 526 348.98 Z" fill="#fff"/></svg>CROMO Shift</div>
+      <span class="pill">Early-access preview</span>
+    </div>
+    <h1>Oracle Fusion data migration, right the first time.</h1>
+    <p class="lead">CROMO Shift checks your data against the target before it loads, then proves every record and every amount after. Fewer load cycles, less back-and-forth, and sign-off you can defend.</p>
+    <div class="chips"><span>Built for Oracle Fusion</span><span>AI-assisted, human-approved</span><span>Count and value reconciliation</span></div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mc.jpg" alt="CROMO Shift Mission Control dashboard showing migration progress" width="1600" height="1000"></div>
+  </div>
+</header>
+
+<section class="w vals">
+  <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M8 12l3 3 5-6"/></svg><h3>Fewer load cycles</h3><p>Setup gaps, bad reference data and missing fields are caught before the upload, not after it fails.</p></div>
+  <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7h6z"/><path d="M19 7l-3 7h6z"/></svg><h3>Proof, not “processed”</h3><p>Counts and values reconciled for every object, with differences flagged until they are explained.</p></div>
+  <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Control for every party</h3><p>Customer, partner and business users work in one place, with approvals and a full audit trail.</p></div>
+</section>
+
+<section class="feat">
+  <div class="w row">
+    <div class="txt">
+      <p class="kick">Smart mapping</p>
+      <h2>Map faster, with confidence</h2>
+      <p>CROMO Shift suggests how each source field maps to the target and shows how sure it is. Your team accepts or changes each one.</p>
+      <ul class="ticks"><li>Suggestions ranked by confidence</li><li>Approved mappings reused on the next project</li><li>Chart of accounts, currency, unit and date rules built in</li><li>Nothing AI suggests runs until a person approves it</li></ul>
+    </div>
+    <div class="shot"><img src="img/map.jpg" alt="Mapping studio with field suggestions and an inspector panel" width="1600" height="1000" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="w row flip">
+    <div class="txt">
+      <p class="kick">Reconciliation</p>
+      <h2>Prove every record and every amount</h2>
+      <p>After a load you see exactly what went in, what was rejected and whether the totals agree.</p>
+      <ul class="ticks"><li>Records processed, loaded and rejected, side by side</li><li>Control totals compared between source and target</li><li>A discrepancy blocks sign-off until it is explained</li></ul>
+    </div>
+    <div class="shot"><img src="img/rec.jpg" alt="Reconciliation screen with record counts and exceptions" width="1600" height="1000" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="w row">
+    <div class="txt">
+      <p class="kick">Evidence</p>
+      <h2>Audit-ready from day one</h2>
+      <p>Every mapping, approval and load is recorded. One click gives a digitally signed evidence pack for auditors and steering committees.</p>
+      <ul class="ticks"><li>Maker-checker approvals on mappings and load packages</li><li>Signed evidence pack with variances explained</li><li>Readiness shown as gates passed, object by object</li></ul>
+    </div>
+    <div class="shot"><img src="img/ev.jpg" alt="Evidence pack screen" width="1600" height="1000" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="jour">
+  <div class="w">
+    <h2>One guided journey, from source file to sign-off</h2>
+    <div class="steps">
+      <div class="st"><b>1</b><h3>Discover</h3><p>Profile source files and read the target setup.</p></div>
+      <div class="st"><b>2</b><h3>Map</h3><p>AI suggests, people approve.</p></div>
+      <div class="st"><b>3</b><h3>Transform</h3><p>Approved rules run the same way every time.</p></div>
+      <div class="st"><b>4</b><h3>Validate</h3><p>Fix errors before anything loads.</p></div>
+      <div class="st"><b>5</b><h3>Load</h3><p>In dependency order, after approval.</p></div>
+      <div class="st"><b>6</b><h3>Reconcile</h3><p>Prove counts and values, then sign off.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="w part">
+  <h2>Built for implementation partners</h2>
+  <div class="cards">
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18.5 14.8c1.6.8 2.6 2.5 3 5.2"/></svg><h3>You lead, we power</h3><p>Partners own the client and the delivery. CROMO Shift gives their teams one governed workspace.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/></svg><h3>SaaS or customer-hosted</h3><p>Use it as a service, or run it inside the customer’s own cloud tenancy.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><h3>Secure by design</h3><p>Each customer’s data kept separate, single sign-on, no default passwords, and no customer data sent to public AI models.</p></div>
+  </div>
+</section>
+
+<section class="w road">
+  <div class="box">
+    <div><h3>Coming next</h3><span class="tag">Roadmap, not yet available</span></div>
+    <ul>
+      <li>Live Oracle Fusion connection: read setup, real loads</li>
+      <li>Pre-load readiness score, targeting 99% first-time success</li>
+      <li>Approval chains, notifications and approve by email</li>
+      <li>Fine-grained roles; file locking, compare and restore</li>
+      <li>Vendor control centre for releases and licences</li>
+      <li>Patching without disrupting live migrations</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="cta">
+  <div class="w">
+    <h2>See CROMO Shift on your next Fusion migration.</h2>
+    <p class="lead">We’re inviting a small group of implementation partners to the early-access preview.</p>
+    <a class="btn" href="mailto:info@cromocore.com?subject=CROMO%20Shift%20Private%20Preview%20request" id="contact">Contact: info@cromocore.com</a>
+    <a class="btn" href="/brochure/cromo-shift-brochure.pdf" download style="margin-left:12px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)">Download PDF</a>
+    <div class="fine">
+      <p>Early-access preview. Features shown run today on synthetic data with simulated loads; results against a live Oracle Fusion environment are not yet measured.</p>
+      <p>Oracle and Oracle Fusion are trademarks of Oracle and/or its affiliates. CROMO Shift is an independent product and is not affiliated with or endorsed by Oracle.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
