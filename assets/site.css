@@ -2,7 +2,7 @@
 @font-face {
   font-family: "Unbounded";
   src: url("/fonts/unbounded-latin.woff") format("woff");
-  font-weight: 300 700;
+  font-weight: 200 700;
   font-display: swap;
 }
 @font-face {
@@ -66,7 +66,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
 .mark svg { width: 32px; height: 32px; }
 .mark span { font-family: var(--font-display); font-weight: 500; font-size: 16px; letter-spacing: 0.04em; }
 .mark b { font-weight: 700; }
-.mark i { font-style: normal; font-weight: 300; color: #A3ADBD; }
+.mark i { font-style: normal; font-weight: 200; color: #5B93FF; }
 .status {
   font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted);
   display: inline-flex; align-items: center; gap: 10px;
