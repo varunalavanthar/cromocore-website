@@ -1,0 +1,11 @@
+/* Temporary New Year greeting (ends 7 January 2027). See new-year.js. */
+.ny { display: flex; align-items: center; justify-content: center; gap: 24px 48px; margin: 0 calc(-1 * clamp(20px, 5vw, 80px)); padding: 32px clamp(20px, 5vw, 80px) 36px; background: #0B1226; border-top: 1px solid rgba(255, 255, 255, .08); }
+.ny[hidden] { display: none; }
+.ny svg { width: 272px; height: auto; flex: none; }
+.ny-title { font-family: var(--font-display); font-weight: 600; font-size: 28px; line-height: 1.2; letter-spacing: -.02em; color: #fff; }
+.ny-text { margin-top: 8px; font-size: 16px; line-height: 1.6; color: #B4C0D4; }
+@media (max-width: 760px) {
+  .ny { flex-direction: column; text-align: center; }
+  .ny svg { width: 220px; }
+  .ny-title { font-size: 24px; }
+}
