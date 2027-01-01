@@ -8,27 +8,32 @@
 <link rel="canonical" href="https://cromocore.com/brochure/">
 <style>
 /* Self-hosted fonts (SIL Open Font License 1.1, see /fonts/OFL-*.txt) */
-@font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/plus-jakarta-sans-latin.woff2") format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:Inter;src:url("/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#FBFCFE,#0D1526);--alt:light-dark(#EEF4FE,#131E35);--ink:light-dark(#0E1A33,#EEF2FA);--body:light-dark(#46536B,#B7C3D9);--line:light-dark(#DCE5F3,#243354);--card:light-dark(#FFFFFF,#18253F);--blue:#2F7BF6;--deep:#1A56C4;--lime:#C6F36B}
+@font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/plus-jakarta-sans-latin-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/plus-jakarta-sans-latin-800.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url("/fonts/inter-latin-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url("/fonts/inter-latin-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#FBFCFE,#0D1526);--alt:light-dark(#EEF4FE,#131E35);--ink:light-dark(#0E1A33,#EEF2FA);--body:light-dark(#46536B,#B7C3D9);--line:light-dark(#DCE5F3,#243354);--card:light-dark(#FFFFFF,#18253F);--blue:#2F6BFF;--deep:#1B4BC8;--lime:#C6F36B}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 Inter,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:'Plus Jakarta Sans',Arial,sans-serif;color:var(--ink);margin:0;line-height:1.08;letter-spacing:-.02em}
 p{margin:0}
-.w{max-width:1240px;margin:0 auto;padding:0 24px}
+h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}
+.w{max-width:1240px;margin:0 auto}
+.w.w{padding-left:24px;padding-right:24px}
 img{display:block;width:100%;height:auto}
 
 /* hero */
-.hero{background:linear-gradient(160deg,#2F7BF6 0%,#1A56C4 70%);color:#E8F0FE;padding:28px 0 0;overflow:hidden}
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font:800 22px 'Plus Jakarta Sans',Arial,sans-serif;color:#fff}
-.logo svg{width:34px;height:34px}
-.pill{font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.16);color:#fff}
-.hero h1{color:#fff;font-size:clamp(38px,6vw,68px);max-width:880px;margin-top:64px}
+.hero{background:linear-gradient(160deg,#2F6BFF 0%,#1B4BC8 70%);color:#E8F0FE;padding:28px 0 0;overflow:hidden}
+.top>*{flex:none}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.logo{white-space:nowrap;display:flex;align-items:center;gap:10px;font:800 22px 'Plus Jakarta Sans',Arial,sans-serif;color:#fff}
+.logo svg{flex:none;width:34px;height:34px}
+.pill{white-space:nowrap;font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.16);color:#fff}
+.hero h1{color:#fff;font-size:clamp(38px,6vw,68px);max-width:940px;margin-top:64px}
 .hero .lead{font-size:clamp(18px,2vw,21px);max-width:680px;margin-top:20px;color:#E8F0FE}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.chips span{font-size:15px;font-weight:600;padding:8px 16px;border-radius:99px;background:#fff;color:#1A56C4}
+.chips span{font-size:15px;font-weight:600;padding:8px 16px;border-radius:99px;background:#fff;color:#1B4BC8}
 .frame{margin-top:56px;border-radius:18px 18px 0 0;background:#fff;padding:10px 10px 0;box-shadow:0 -10px 60px rgba(8,20,60,.35)}
 .frame .bar{display:flex;gap:6px;padding:4px 6px 10px}.frame .bar i{width:10px;height:10px;border-radius:50%;background:#DCE5F3}
 .frame img{border-radius:8px 8px 0 0}
@@ -37,21 +42,21 @@ img{display:block;width:100%;height:auto}
 .vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding:80px 0}
 .val svg{width:48px;height:48px;padding:11px;border-radius:14px;background:var(--alt);color:var(--blue)}
 .val h3{font-size:26px;margin:18px 0 8px}
-@media(max-width:760px){.vals{grid-template-columns:minmax(0,1fr);gap:32px;padding:56px 0}}
+@media screen and (max-width:760px){.vals{grid-template-columns:minmax(0,1fr);gap:32px;padding:56px 0}}
 
 /* features */
 .feat{padding:88px 0;background:var(--alt)}
-.feat:nth-of-type(even){background:var(--bg)}
-.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
-.row.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.row.flip .txt{order:2}
-.kick{font-weight:600;color:var(--blue);margin-bottom:12px}
+.feat.b{background:var(--bg)}
+.row{display:grid;gap:44px}
+.txt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;align-items:start}
+.kick{font-weight:600;color:light-dark(#2F6BFF,#7FB0FF);margin-bottom:12px}
 .txt h2{font-size:clamp(30px,3.6vw,44px)}
-.txt>p{margin-top:16px;font-size:18px}
-.ticks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.txt .say{margin-top:16px;font-size:18px}
+.ticks{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:14px}
 .ticks li{display:flex;gap:12px;align-items:flex-start}
 .ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
-.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(14,26,51,.16);background:#fff}
-@media(max-width:860px){.row,.row.flip{grid-template-columns:minmax(0,1fr);gap:32px}.row.flip .txt{order:0}.feat{padding:56px 0}}
+.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(14,26,51,.16);background:#fff;padding:14px}.shot.full{padding:0}
+@media screen and (max-width:860px){.shot{padding:6px;border-radius:12px}.row{gap:32px}.txt{grid-template-columns:minmax(0,1fr)}.ticks{margin-top:24px}.feat,.jour,.part{padding:56px 0}.road{padding-bottom:56px}}
 
 /* journey */
 .jour{padding:88px 0;background:#0E1A33;color:#B7C3D9}
@@ -61,8 +66,8 @@ img{display:block;width:100%;height:auto}
 .st b{display:block;font:800 30px 'Plus Jakarta Sans',Arial,sans-serif;color:#7FB0FF}
 .st h3{color:#fff;font-size:20px;margin:8px 0 6px}
 .st p{font-size:15px;line-height:1.5}
-@media(max-width:960px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:520px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (max-width:960px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media screen and (max-width:520px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* partners */
 .part{padding:88px 0}
@@ -71,7 +76,7 @@ img{display:block;width:100%;height:auto}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
 .card svg{width:28px;height:28px;color:var(--blue)}
 .card h3{font-size:21px;margin:14px 0 8px}
-@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
 
 /* roadmap */
 .road{padding:0 0 88px}
@@ -80,20 +85,38 @@ img{display:block;width:100%;height:auto}
 .box .tag{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px;background:var(--alt);color:var(--body)}
 .box ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
 .box li{padding-left:18px;position:relative}.box li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;border:2px solid var(--blue)}
-@media(max-width:760px){.box{grid-template-columns:minmax(0,1fr);padding:24px}.box ul{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:760px){.box{grid-template-columns:minmax(0,1fr);padding:24px}.box ul{grid-template-columns:minmax(0,1fr)}}
 
 /* cta */
-.cta{background:linear-gradient(160deg,#2F7BF6,#1A56C4);color:#E8F0FE;padding:80px 0 40px}
+.cta{background:linear-gradient(160deg,#2F6BFF,#1B4BC8);color:#E8F0FE;padding:80px 0 40px}
 .cta h2{color:#fff;font-size:clamp(32px,4.4vw,54px);max-width:860px}
 .cta .lead{font-size:20px;margin-top:16px;max-width:640px}
-.btn{display:inline-block;margin-top:28px;background:#fff;color:#1A56C4;font-weight:600;padding:14px 26px;border-radius:12px;text-decoration:none}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;border:1px solid #fff;background:#fff;color:#1B4BC8;font-weight:600;padding:14px 26px;border-radius:12px;text-decoration:none}
+.btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+@media screen and (max-width:520px){.btn{width:100%;text-align:center}.logo{font-size:20px;gap:8px}.logo svg{width:32px;height:32px}.pill{font-size:12px;padding:5px 11px}.hero h1{margin-top:44px}.frame{margin-top:40px}}
 .fine{margin-top:64px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:13px;color:#CFDDF8;display:grid;gap:6px}
-@media print{a[download]{display:none!important}.hero,.cta,.jour{-webkit-print-color-adjust:exact;print-color-adjust:exact}.feat,.jour,.part{break-inside:avoid}}
-.w.w{padding-left:24px;padding-right:24px}
+/* PDF: four full pages, 1240 x 1754 px (A4 shape) */
+@page{size:1240px 1754px;margin:0}
+@media print{
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a[download]{display:none}
+.pg{height:1754px;overflow:hidden;display:flex;flex-direction:column;break-after:page}.pg:last-of-type{break-after:auto}
+.pg>*{width:100%}
+.w.w{padding-left:56px;padding-right:56px}
+.hero{padding-top:44px}.hero h1{margin-top:100px}.frame{margin-top:72px}.cta>.w{width:100%}.row{gap:28px}
+.vals{flex:1;align-content:center;padding-top:0;padding-bottom:0}
+.feat{flex:1 1 auto;padding:0;display:flex;align-items:center}
+.shot{box-shadow:0 12px 32px rgba(14,26,51,.12)}
+.jour{padding:64px 0}.steps{margin-top:32px}
+.part{padding-top:60px;padding-bottom:36px}.cards{margin-top:28px}.road{padding-bottom:60px}
+.cta{flex:1;padding:0;display:flex;align-items:center}.fine{margin-top:48px}
+}
 </style>
 </head>
 <body>
 
+<div class="pg">
 <header class="hero">
   <div class="w">
     <div class="top">
@@ -103,7 +126,7 @@ img{display:block;width:100%;height:auto}
     <h1>Oracle Fusion data migration, right the first time.</h1>
     <p class="lead">CROMO Shift checks your data against the target before it loads, then proves every record and every amount after. Fewer load cycles, less back-and-forth, and sign-off you can defend.</p>
     <div class="chips"><span>Built for Oracle Fusion</span><span>AI-assisted, human-approved</span><span>Count and value reconciliation</span></div>
-    <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mc.jpg" alt="CROMO Shift Mission Control showing records loaded (simulated), validation results, open issues and reconciled value" width="1600" height="900"></div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mc.jpg" alt="CROMO Shift Mission Control showing records loaded (simulated), validation results, open issues and reconciled value" width="1920" height="1080"></div>
   </div>
 </header>
 
@@ -113,54 +136,71 @@ img{display:block;width:100%;height:auto}
   <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Control for every party</h3><p>Customer, partner and business users work in one place, with approvals and a full audit trail.</p></div>
 </section>
 
+</div>
+
+<div class="pg">
 <section class="feat">
   <div class="w row">
     <div class="txt">
+      <div>
       <p class="kick">Smart mapping</p>
       <h2>Map faster, with confidence</h2>
-      <p>CROMO Shift suggests how each source field maps to the target and shows how sure it is. Your team accepts or changes each one.</p>
+      <p class="say">CROMO Shift suggests how each source field maps to the target and shows how sure it is. Your team accepts or changes each one.</p>
+      </div>
       <ul class="ticks"><li>Suggestions ranked by confidence</li><li>Approved mappings reused on the next project</li><li>Chart of accounts, currency, unit and date rules built in</li><li>Nothing AI suggests runs until a person approves it</li></ul>
     </div>
-    <div class="shot"><img src="img/map.jpg" alt="Mapping step with a suggested source column, sample values and match strength for each field" width="1600" height="900" loading="lazy"></div>
+    <div class="shot"><img src="img/map.jpg" alt="Mapping step with a suggested source column, sample values and match strength for each field" width="1430" height="580" loading="lazy"></div>
   </div>
 </section>
 
-<section class="feat">
-  <div class="w row flip">
+<section class="feat b">
+  <div class="w row">
     <div class="txt">
+      <div>
       <p class="kick">Reconciliation</p>
       <h2>Prove every record and every amount</h2>
-      <p>After a load you see exactly what arrived, what is missing and whether the totals agree.</p>
+      <p class="say">After a load you see exactly what arrived, what is missing and whether the totals agree.</p>
+      </div>
       <ul class="ticks"><li>Records processed, loaded and rejected, side by side</li><li>Control totals compared between source and target</li><li>Amounts checked against a report you upload from the old system</li><li>A discrepancy blocks sign-off until it is resolved</li></ul>
     </div>
-    <div class="shot"><img src="img/rec.jpg" alt="Reconciliation screen where one missing invoice blocks sign-off" width="1600" height="900" loading="lazy"></div>
+    <div class="shot"><img src="img/rec.jpg" alt="Reconciliation screen where one missing invoice blocks sign-off" width="1443" height="530" loading="lazy"></div>
   </div>
 </section>
 
+</div>
+
+<div class="pg">
 <section class="feat">
   <div class="w row">
     <div class="txt">
+      <div>
       <p class="kick">Evidence</p>
       <h2>Audit-ready from day one</h2>
-      <p>Every mapping, approval and load is recorded. One click gives a digitally signed evidence pack for auditors and steering committees.</p>
+      <p class="say">Every mapping, approval and load is recorded. One click gives a digitally signed evidence pack for auditors and steering committees.</p>
+      </div>
       <ul class="ticks"><li>Maker-checker approvals on mappings and load packages</li><li>Signed evidence pack with variances explained</li><li>Readiness shown as gates passed, object by object</li></ul>
     </div>
-    <div class="shot"><img src="img/ev.jpg" alt="Readiness screen with 18 of 18 evidence gates passed for a signed-off project" width="1600" height="900" loading="lazy"></div>
+    <div class="shot"><img src="img/ev.jpg" alt="Sign-off screen: source, package and destination totals agree, and a reviewer records what they checked" width="1446" height="666" loading="lazy"></div>
   </div>
 </section>
 
-<section class="feat">
-  <div class="w row flip">
+<section class="feat b">
+  <div class="w row">
     <div class="txt">
+      <div>
       <p class="kick">Teamwork</p>
       <h2>The right person, at the right step</h2>
-      <p>Give each person a role on each project. Everyone sees the tasks waiting for them, and reviewers can act straight from an email.</p>
+      <p class="say">Give each person a role on each project. Everyone sees the tasks waiting for them, and reviewers can act straight from an email.</p>
+      </div>
       <ul class="ticks"><li>Roles set project by project</li><li>A task inbox with reminders</li><li>Approve by email, through a secure link that confirms the decision in CROMO Shift</li></ul>
     </div>
-    <div class="shot"><img src="img/team.jpg" alt="Administration screen giving a person a role on one project" width="1600" height="900" loading="lazy"></div>
+    <div class="shot full"><img src="img/team.jpg" alt="Administration screen giving a person a role on one project" width="1534" height="674" loading="lazy"></div>
   </div>
 </section>
 
+</div>
+
+<div class="pg">
 <section class="jour">
   <div class="w">
     <h2>One guided journey, from source file to sign-off</h2>
@@ -202,13 +242,16 @@ img{display:block;width:100%;height:auto}
   <div class="w">
     <h2>See CROMO Shift on your next Fusion migration.</h2>
     <p class="lead">We’re inviting a small group of implementation partners to the early-access preview.</p>
+    <div class="btns">
     <a class="btn" href="mailto:info@cromocore.com?subject=CROMO%20Shift%20Private%20Preview%20request" id="contact">Contact: info@cromocore.com</a>
-    <a class="btn" href="/brochure/cromo-shift-brochure.pdf" download style="margin-left:12px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)">Download PDF</a>
+    <a class="btn alt" href="/brochure/cromo-shift-brochure.pdf" download>Download PDF</a>
+    </div>
     <div class="fine">
       <p>Early-access preview. Features shown run today on synthetic data with simulated loads; results against a live Oracle Fusion environment are not yet measured.</p>
       <p>Oracle and Oracle Fusion are trademarks of Oracle and/or its affiliates. CROMO Shift is an independent product and is not affiliated with or endorsed by Oracle.</p>
     </div>
   </div>
 </footer>
+</div>
 </body>
 </html>
