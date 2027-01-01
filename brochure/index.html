@@ -10,6 +10,8 @@
 /* Self-hosted fonts (SIL Open Font License 1.1, see /fonts/OFL-*.txt) */
 @font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/plus-jakarta-sans-latin-700.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/plus-jakarta-sans-latin-800.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Montserrat;src:url("/fonts/montserrat-latin-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Montserrat;src:url("/fonts/montserrat-latin-600.woff2") format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:Inter;src:url("/fonts/inter-latin-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url("/fonts/inter-latin-600.woff2") format("woff2");font-weight:600;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#FBFCFE,#0D1526);--alt:light-dark(#EEF4FE,#131E35);--ink:light-dark(#0E1A33,#EEF2FA);--body:light-dark(#46536B,#B7C3D9);--line:light-dark(#DCE5F3,#243354);--card:light-dark(#FFFFFF,#18253F);--blue:#2F6BFF;--deep:#1B4BC8;--lime:#C6F36B}
@@ -27,8 +29,8 @@ img{display:block;width:100%;height:auto}
 .hero{background:linear-gradient(160deg,#2F6BFF 0%,#1B4BC8 70%);color:#E8F0FE;padding:28px 0 0;overflow:hidden}
 .top>*{flex:none}
 .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
-.logo{white-space:nowrap;display:flex;align-items:center;gap:10px;font:800 22px 'Plus Jakarta Sans',Arial,sans-serif;color:#fff}
-.logo svg{flex:none;width:34px;height:34px}
+.logo{white-space:nowrap;display:flex;align-items:center;gap:14px;font:600 24px Montserrat,Arial,sans-serif;letter-spacing:.03em;color:#fff}.logo i{font-style:normal;font-weight:400}
+.logo svg{flex:none;width:44px;height:44px}
 .pill{white-space:nowrap;font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.16);color:#fff}
 .hero h1{color:#fff;font-size:clamp(38px,6vw,68px);max-width:940px;margin-top:64px}
 .hero .lead{font-size:clamp(18px,2vw,21px);max-width:680px;margin-top:20px;color:#E8F0FE}
@@ -94,7 +96,7 @@ img{display:block;width:100%;height:auto}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{display:inline-block;border:1px solid #fff;background:#fff;color:#1B4BC8;font-weight:600;padding:14px 26px;border-radius:12px;text-decoration:none}
 .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
-@media screen and (max-width:520px){.btn{width:100%;text-align:center}.logo{font-size:20px;gap:8px}.logo svg{width:32px;height:32px}.pill{font-size:12px;padding:5px 11px}.hero h1{margin-top:44px}.frame{margin-top:40px}}
+@media screen and (max-width:520px){.btn{width:100%;text-align:center}.logo{font-size:19px;gap:9px}.logo svg{width:36px;height:36px}.pill{font-size:12px;padding:5px 11px}.hero h1{margin-top:44px}.frame{margin-top:40px}}
 .fine{margin-top:64px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:13px;color:#CFDDF8;display:grid;gap:6px}
 /* PDF: four full pages, 1240 x 1754 px (A4 shape) */
 @page{size:1240px 1754px;margin:0}
@@ -120,13 +122,13 @@ a[download]{display:none}
 <header class="hero">
   <div class="w">
     <div class="top">
-      <div class="logo"><svg viewBox="302 238 420 420" aria-hidden="true"><path d="M688.4 561.0 A197 197 0 1 1 688.4 335.0 C650.0 345.0 619.3 388.4 594.6 356.9 A148 148 0 1 0 594.6 539.1 C619.3 507.6 650.0 551.0 688.4 561.0 Z" fill="none" stroke="#fff" stroke-width="26" stroke-miterlimit="8"/><path d="M526 348.98 A100 100 0 1 0 526 547.02 A100 100 0 0 1 526 348.98 Z" fill="#fff"/></svg>CROMO Shift</div>
+      <div class="logo"><svg viewBox="302 238 420 420" aria-hidden="true"><path d="M688.4 561.0 A197 197 0 1 1 688.4 335.0 C650.0 345.0 619.3 388.4 594.6 356.9 A148 148 0 1 0 594.6 539.1 C619.3 507.6 650.0 551.0 688.4 561.0 Z" fill="none" stroke="#fff" stroke-width="22" stroke-miterlimit="8"/><path d="M526 348.98 A100 100 0 1 0 526 547.02 A100 100 0 0 1 526 348.98 Z" fill="#fff"/></svg><span>CROMO <i>Shift</i></span></div>
       <span class="pill">Early-access preview</span>
     </div>
     <h1>Oracle Fusion data migration, right the first time.</h1>
     <p class="lead">CROMO Shift checks your data against the target before it loads, then proves every record and every amount after. Fewer load cycles, less back-and-forth, and sign-off you can defend.</p>
     <div class="chips"><span>Built for Oracle Fusion</span><span>AI-assisted, human-approved</span><span>Count and value reconciliation</span></div>
-    <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mc.jpg" alt="CROMO Shift Mission Control showing records loaded (simulated), validation results, open issues and reconciled value" width="1920" height="1080"></div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mc.jpg" alt="CROMO Shift Mission Control showing records loaded (simulated), validation results, open issues and reconciled value" width="1546" height="983"></div>
   </div>
 </header>
 
