@@ -9,7 +9,7 @@ Coming-soon site for [cromocore.com](https://cromocore.com), hosted on GitHub Pa
 | `404.html` | Branded not-found page |
 | `assets/site.css`, `assets/site.js` | Shared styles and the star-field animation (with a pause control) |
 | `assets/shift.css`, `assets/ux.css`, `assets/ux.js` | Landing page styles and interactions (tabs, stepper, copy-email, run card) |
-| `fonts/` | Self-hosted Unbounded and Manrope (SIL OFL 1.1, licences included) |
+| `fonts/` | Self-hosted Unbounded and Manrope, plus Plus Jakarta Sans and Inter for the brochure (SIL OFL 1.1, licences included) |
 | `favicon.svg`, `robots.txt`, `sitemap.xml`, `CNAME` | Site metadata |
 
 Before adding analytics, pixels or any form: add a consent banner that blocks
